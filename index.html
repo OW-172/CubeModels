@@ -3,48 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CubeModels: 3D-Scan und industrieller 3D-Druck, Flexi-Tiere, Bilderrahmen, Deko und CM-Light. Website und Shop im Aufbau.">
+  <meta name="description" content="CubeModels: industrieller 3D-Scan und 3D-Druck, 3D-gedrucktes Design, Designlampen und Zubehör. Website und Shop im Aufbau.">
   <title>CubeModels</title>
   <style>
-    body {
-      margin: 0;
-      color: #fff;
-      background: #101419;
-      font-family: system-ui, sans-serif;
-    }
-    main {
-      display: grid;
-      min-height: 100vh;
-      min-height: 100svh;
-      place-items: center;
-    }
-    .workshop {
-      display: block;
-      width: min(100%, 1097px, 101vh);
-      width: min(100%, 1097px, 101svh);
-      height: auto;
-    }
-    .screen-reader-text {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip-path: inset(50%);
-      white-space: nowrap;
-    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #101419; color: #fff; font: 16px/1.5 system-ui, sans-serif; }
+    main { width: min(100%, 1097px); margin-inline: auto; background: #202831; }
+    .hero { position: relative; }
+    .workshop { display: block; width: 100%; height: auto; }
+    .cube { position: absolute; top: 5%; left: 50%; transform: translateX(-50%); width: clamp(42px, 11%, 110px); height: auto; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .cards { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0 4% 5%; margin-top: -1rem; }
+    article { text-align: center; padding: 1.25rem 1rem; border-radius: 20px; border: 1px solid #ffffff36; background: linear-gradient(145deg, #46505bc9, #272c32ef); }
+    article img { width: 100%; height: 140px; object-fit: contain; }
+    h2 { margin: .55rem 0 .75rem; font-size: clamp(1.15rem, 2.45vw, 1.7rem); }
+    p { margin: .45rem 0 0; }
+    p[lang="en"] { margin-top: .9rem; color: #d3dae2; }
+    strong { display: block; }
+    @media (max-width: 720px) { .cards { grid-template-columns: 1fr; margin-top: 0; } }
   </style>
 </head>
 <body>
   <main>
-    <img class="workshop" src="./cubemodels-werkstatt.png" width="1097" height="1086" alt="">
-    <div class="screen-reader-text">
-      <h1>CubeModels – Website und Shop im Aufbau</h1>
-      <p lang="en">Website and online shop coming soon</p>
-      <ul>
-        <li>CubeModels B2B</li>
-        <li>CubeModels Shop</li>
-        <li>CM-Light</li>
-      </ul>
+    <header class="hero">
+      <img class="workshop" src="./werkstatt-hero.jpg" alt="" width="1097" height="644">
+      <img class="cube" src="./cubemodels-wuerfel.png" alt="CubeModels" width="2000" height="2231">
+      <div class="sr">
+        <h1>Website und Shop im Aufbau</h1>
+        <p lang="en">Website and online shop coming soon</p>
+      </div>
+    </header>
+    <div class="cards">
+      <article>
+        <img src="./cubemodels-b2b.png" alt="CubeModels – 3D Scanning &amp; Printing">
+        <h2>CubeModels B2B</h2>
+        <p><strong>Industrieller 3D-Scan und 3D-Druck</strong>Wir digitalisieren Bauteile und fertigen Prototypen und Kleinserien.</p>
+        <p lang="en"><strong>Industrial 3D scanning and 3D printing</strong>We digitise parts and produce prototypes and small batches.</p>
+      </article>
+      <article>
+        <img src="./cubemodels-shop.png" alt="">
+        <h2>CubeModels Shop</h2>
+        <p><strong>3D-gedrucktes Design für den Alltag</strong>Entdecke bewegliche Flexi-Tiere, individuelle Bilderrahmen und Deko für dein Zuhause.</p>
+        <p lang="en"><strong>3D-printed design for everyday life</strong>Discover articulated Flexi animals, custom photo frames and décor for your home.</p>
+      </article>
+      <article>
+        <img src="./CM-Light_Nr6_transparent.png" alt="CM-Light">
+        <h2>CubeModels Light</h2>
+        <p><strong>Designlampen und Zubehör</strong>Entdecke 3D-gedruckte Lampen mit charakteristischen Formen und passendes Zubehör.</p>
+        <p lang="en"><strong>Designer lamps and accessories</strong>Discover 3D-printed lamps with distinctive shapes and matching accessories.</p>
+      </article>
     </div>
   </main>
 </body>
