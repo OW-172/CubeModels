@@ -7,25 +7,45 @@
   <style>
     body {
       margin: 0;
-      min-height: 100vh;
       min-height: 100svh;
       display: grid;
       place-items: center;
-      background: #fff;
+      background: #f7f7f8;
       color: #171717;
       font-family: system-ui, sans-serif;
     }
-    main { padding: 2rem 1.25rem; text-align: center; }
-    img { display: block; width: min(100%, 22rem); height: auto; margin: 0 auto 1.5rem; }
-    h1 { margin: 0; font-size: clamp(1.25rem, 4vw, 1.625rem); font-weight: 600; }
+    main { box-sizing: border-box; width: min(100%, 70rem); padding: 2rem 1rem; text-align: center; }
+    h1 { margin: 0; font-size: clamp(1.5rem, 5vw, 2.25rem); }
     p { margin: .4rem 0 0; color: #525252; }
+    .areas { display: grid; gap: 1rem; margin-top: 2rem; }
+    section { padding: 1.5rem 1rem; background: #fff; border: 1px solid #e3e3e5; border-radius: 1rem; }
+    .brand { display: grid; place-items: center; height: 10rem; margin: 0 0 1rem; font-size: 1.65rem; }
+    .brand img { display: block; width: 100%; max-width: 13rem; height: 10rem; object-fit: contain; }
+    .light { color: #920653; }
+    @media (min-width: 52rem) { .areas { grid-template-columns: repeat(3, 1fr); } }
   </style>
 </head>
 <body>
   <main>
-    <img src="./logo.png" alt="CubeModels">
     <h1>Website und Shop im Aufbau</h1>
     <p lang="en">Website and online shop coming soon</p>
+    <div class="areas">
+      <section>
+        <h2 class="brand">CubeModels · B2B</h2>
+        <p>3D-Scan und industrieller 3D-Druck</p>
+        <p lang="en">3D scanning and industrial 3D printing</p>
+      </section>
+      <section>
+        <h2 class="brand"><img src="./logo.png" alt="CubeModels Shop"></h2>
+        <p>Flexi-Tiere, Bilderrahmen und Deko</p>
+        <p lang="en">Flexi animals, photo frames and home décor</p>
+      </section>
+      <section>
+        <h2 class="brand light">CM-Light</h2>
+        <p>Lampen und Lichtdesign</p>
+        <p lang="en">Lamps and lighting design</p>
+      </section>
+    </div>
   </main>
 </body>
 </html>
