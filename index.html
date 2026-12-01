@@ -3,47 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CubeModels: 3D-Scan und industrieller 3D-Druck, Flexi-Tiere, Bilderrahmen, Deko und CM-Light. Website und Shop im Aufbau.">
   <title>CubeModels</title>
   <style>
     body {
       margin: 0;
-      min-height: 100svh;
-      display: grid;
-      place-items: center;
-      background: #f7f7f8;
-      color: #171717;
+      color: #fff;
+      background: #101419;
       font-family: system-ui, sans-serif;
     }
-    main { box-sizing: border-box; width: min(100%, 70rem); padding: 2rem 1rem; text-align: center; }
-    h1 { margin: 0; font-size: clamp(1.5rem, 5vw, 2.25rem); }
-    p { margin: .4rem 0 0; color: #525252; }
-    .areas { display: grid; gap: 1rem; margin-top: 2rem; }
-    section { padding: 1.5rem 1rem; background: #fff; border: 1px solid #e3e3e5; border-radius: 1rem; }
-    .brand { display: grid; place-items: center; height: 10rem; margin: 0 0 1rem; font-size: 1.65rem; }
-    .brand img { display: block; width: 100%; max-width: 13rem; height: 10rem; object-fit: contain; }
-    @media (min-width: 52rem) { .areas { grid-template-columns: repeat(3, 1fr); } }
+    main {
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      place-items: center;
+    }
+    .workshop {
+      display: block;
+      width: min(100%, 1097px, 101vh);
+      width: min(100%, 1097px, 101svh);
+      height: auto;
+    }
+    .screen-reader-text {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
   </style>
 </head>
 <body>
   <main>
-    <h1>Website und Shop im Aufbau</h1>
-    <p lang="en">Website and online shop coming soon</p>
-    <div class="areas">
-      <section>
-        <h2 class="brand"><img src="./CubeModels_Vertikal_6000px_RGBA.png" alt="CubeModels B2B"></h2>
-        <p>3D-Scan und industrieller 3D-Druck</p>
-        <p lang="en">3D scanning and industrial 3D printing</p>
-      </section>
-      <section>
-        <h2 class="brand"><img src="./logo.png" alt="CubeModels Shop"></h2>
-        <p>Flexi-Tiere, Bilderrahmen und Deko</p>
-        <p lang="en">Flexi animals, photo frames and home décor</p>
-      </section>
-      <section>
-        <h2 class="brand"><img src="./CM-Light_Nr6_transparent.png" alt="CM-Light"></h2>
-        <p>Lampen und Lichtdesign</p>
-        <p lang="en">Lamps and lighting design</p>
-      </section>
+    <img class="workshop" src="./cubemodels-werkstatt.png" width="1097" height="1086" alt="">
+    <div class="screen-reader-text">
+      <h1>CubeModels – Website und Shop im Aufbau</h1>
+      <p lang="en">Website and online shop coming soon</p>
+      <ul>
+        <li>CubeModels B2B</li>
+        <li>CubeModels Shop</li>
+        <li>CM-Light</li>
+      </ul>
     </div>
   </main>
 </body>
